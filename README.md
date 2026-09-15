@@ -4,6 +4,10 @@
 
 This project analysed over 5,000 user-generated hotel reviews from TripAdvisor, covering more than 100 Sri Lankan hotels. The goal was to extract customer sentiments and identify areas of excellence or concern across various aspects of the hotel experience, such as service, food, and room quality. By using a combination of automated tools and machine learning methods, the analysis aimed to deliver actionable insights for decision-making, marketing, and operational improvements.   
 
+
+**Medium Article:** [Unlocking Hotel Insights: What 5,000 TripAdvisor Reviews Reveal About Sri Lankan Hospitality](https://medium.com/@chooladevapiyasiri/unlocking-hotel-insights-what-5-000-tripadvisor-reviews-reveal-about-sri-lankan-hospitality-2b6fed643da0)
+
+
 ## Project Objectives
 - Analyze large-scale hotel review data
 - Automatically establish sentiment labels using ensemble methods
@@ -158,8 +162,3 @@ Instead of trying to label everything upfront, use active learning, where the BE
 - GloVe
 - Pandas / NumPy
 - Matplotlib / Seaborn
-
-### Medium Article
-
-Full detailed walkthrough available here:
-[Medium Article Link](https://medium.com/@chooladevapiyasiri/unlocking-hotel-insights-what-5-000-tripadvisor-reviews-reveal-about-sri-lankan-hospitality-2b6fed643da0)
