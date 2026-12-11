@@ -109,8 +109,11 @@ Results showed, Fine-tuned BERT significantly outperformed all other models, esp
 
 ## Model Performance
 
-
-
+<p align="center">
+  <img src="images/7.png" alt="Fine-tuned BERT Confusion Matrix" width="750">
+  <br>
+  <em>Fine-tuned BERT Confusion Matrix</em>
+</p>
 
 | Model                              | Accuracy (%) | F1-Score (Label=1) (%) | Precision (0) (%) | Recall (0) (%) | F1-Score (0) (%) |
 |------------------------------------|--------------|-------------------------|-------------------|----------------|------------------|
@@ -118,8 +121,6 @@ Results showed, Fine-tuned BERT significantly outperformed all other models, esp
 | SVM + BERT Embeddings               | 96.55        | 98.21                  | 40.57             | 68.20          | 50.70            |
 | XGBoost + BERT Embeddings           | 93.63        | 96.64                  | 26.84             | 83.33          | 40.58            |
 | Fine-Tuned BERT                     | 98.87        | 99.42                  | 78.57             | 78.57          | 78.57            |            
-
-Table: Model Performance Overview
 
 Although fine-tuning is computationally expensive, its superior performance especially on underrepresented classes justifies its use in sentiment analysis tasks.                 
 
