@@ -4,9 +4,7 @@
 
 This project analysed over 5,000 user-generated hotel reviews from TripAdvisor, covering more than 100 Sri Lankan hotels. The goal was to extract customer sentiments and identify areas of excellence or concern across various aspects of the hotel experience, such as service, food, and room quality. By using a combination of automated tools and machine learning methods, the analysis aimed to deliver actionable insights for decision-making, marketing, and operational improvements.   
 
-
 **Medium Article:** [Unlocking Hotel Insights: What 5,000 TripAdvisor Reviews Reveal About Sri Lankan Hospitality](https://medium.com/@chooladevapiyasiri/unlocking-hotel-insights-what-5-000-tripadvisor-reviews-reveal-about-sri-lankan-hospitality-2b6fed643da0)
-
 
 ## Project Objectives
 - Analyze large-scale hotel review data
@@ -32,27 +30,41 @@ Preprocessing included:
 ### Review Distribution
 Most hotels had between 30 and 60 reviews, with customer feedback averaging 87 words per review. As shown below, most customers left 4- or 5-star ratings, indicating overall satisfaction.
 
-![Alt text](images/1.png)
-Figure 1: Review Length Histogram
+<p align="center">
+  <img src="images/1.png" alt="Review Length Histogram" width="750">
+  <br>
+  <em>Review Length Histogram</em>
+</p>
 
-![Alt text](images/2.png)          
-Figure 2: Review Rating Distribution
-
+<p align="center">
+  <img src="images/2.png" alt="Review Rating Distribution" width="750">
+  <br>
+  <em>Review Rating Distribution</em>
+</p>
 
 ### Review Length vs. Sentiment
 An interesting pattern emerged: negative reviews were noticeably longer. This suggests that dissatisfied guests invest more effort in detailing their experiences.
 
-![Alt text](images/3.png)          
-Figure 3: Distribution of Average Review Length by Rating
+<p align="center">
+  <img src="images/3.png" alt="Distribution of Average Review Length by Rating" width="750">
+  <br>
+  <em>Distribution of Average Review Length by Rating</em>
+</p>
 
 ### Traveler Demographics
 Families and couples contributed the majority of reviews. Their comments were also longer, on average, compared to solo or business travellers.
 
-![Alt text](images/4.png)        
-Figure 4: Review Count by Trip Type
+<p align="center">
+  <img src="images/4.png" alt="Review Count by Trip Type" width="750">
+  <br>
+  <em>Review Count by Trip Type</em>
+</p>
 
-![Alt text](images/5.png)          
-Figure 5: Review Length by Trip Type
+<p align="center">
+  <img src="images/5.png" alt="Review Length by Trip Type" width="750">
+  <br>
+  <em>Review Length by Trip Type</em>
+</p>
 
 These findings indicate that dissatisfied guests take more time to explain their experiences, offering valuable information for improvement.       
 
@@ -97,6 +109,9 @@ Results showed, Fine-tuned BERT significantly outperformed all other models, esp
 
 ## Model Performance
 
+
+
+
 | Model                              | Accuracy (%) | F1-Score (Label=1) (%) | Precision (0) (%) | Recall (0) (%) | F1-Score (0) (%) |
 |------------------------------------|--------------|-------------------------|-------------------|----------------|------------------|
 | Logistic Regression + BERT Embeddings | 94.71        | 97.22                  | 31.03             | 84.84          | 45.44            |
@@ -104,7 +119,7 @@ Results showed, Fine-tuned BERT significantly outperformed all other models, esp
 | XGBoost + BERT Embeddings           | 93.63        | 96.64                  | 26.84             | 83.33          | 40.58            |
 | Fine-Tuned BERT                     | 98.87        | 99.42                  | 78.57             | 78.57          | 78.57            |            
 
-Table 1: Model Performance Overview
+Table: Model Performance Overview
 
 Although fine-tuning is computationally expensive, its superior performance especially on underrepresented classes justifies its use in sentiment analysis tasks.                 
 
